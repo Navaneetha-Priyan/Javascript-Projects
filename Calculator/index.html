@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="icon" href="https://tse1.mm.bing.net/th?id=OIP.P5JzeslCDd1qA6KnKvWC2QHaHa&pid=Api&P=0&h=180">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator">
+            <input type="text" class="input-box" id="input-box" readonly>
+            <div class="set-1">
+                <button class="buttonc" onclick="clearC()">C</button>
+                <button class="buttondiv" onclick="appendToDisplay('/')">/</button>
+                <button class="buttonmul" onclick="appendToDisplay('*')">*</button>
+            </div>
+            <div class="set-2">
+                <button class="button7" onclick="appendToDisplay('7')">7</button>
+                <button class="button8" onclick="appendToDisplay('8')">8</button>
+                <button class="button9" onclick="appendToDisplay('9')">9</button>
+                <button class="buttonmin" onclick="appendToDisplay('-')">-</button>
+            </div>
+            <div class="set-3">
+                <button class="button4" onclick="appendToDisplay('4')">4</button>
+                <button class="button5" onclick="appendToDisplay('5')">5</button>
+                <button class="button6" onclick="appendToDisplay('6')">6</button>
+                <button class="buttonplus" onclick="appendToDisplay('+')">+</button>
+            </div>
+            <div class="set-4">
+                <button class="button1" onclick="appendToDisplay('1')">1</button>
+                <button class="button2" onclick="appendToDisplay('2')">2</button>
+                <button class="button3" onclick="appendToDisplay('3')">3</button>
+            </div>
+            <div class="set-5">
+                <button class="button0" onclick="appendToDisplay('0')">0</button>
+                <button class="button00" onclick="appendToDisplay('00')">00</button>
+                <button class="buttondot" onclick="appendToDisplay('.')">.</button>
+                <button class="buttoneql" onclick="calculate()">=</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
